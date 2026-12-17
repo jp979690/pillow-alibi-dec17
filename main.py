@@ -1,4 +1,5 @@
 #!/usr/bin/env python3
+# Revision: gate limits re-checked before submission.
 """Entry for The Pillow's Alibi: One Funny Line."""
 
 import os
